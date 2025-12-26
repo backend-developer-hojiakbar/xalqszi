@@ -1,0 +1,9 @@
+{
+  "name": "XalqSo'zi _6",
+  "description": "A modern, AI-integrated news platform for Xalq So'zi featuring real-time voice interaction, smart content generation, and deep analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
